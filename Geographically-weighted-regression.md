@@ -2,7 +2,7 @@ GWR -equation
 
 ![gwr_coef](http://desktop.arcgis.com/en/arcmap/10.3/tools/spatial-statistics-toolbox/GUID-2C0DC6C8-B6AA-41C9-A8DC-277FE927AD40-web.png)
 
-GWR-output
+GWR-output - EXAMPLE
 
 ![gwr_coef](https://github.com/lrayle/rental-listings-census/blob/master/figure/gwr_coef.jpg)
 
