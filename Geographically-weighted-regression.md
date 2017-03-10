@@ -1,5 +1,5 @@
 GWR -equation
-![gwr_coef](https://www.google.com/search?q=geographically+weighted+regression&espv=2&source=lnms&tbm=isch&sa=X&sqi=2&ved=0ahUKEwi6xvnszczSAhXmjlQKHRDPDM0Q_AUIBygC&biw=1378&bih=785#imgrc=UdMMe15AhamHQM:)
+![gwr_coef](http://desktop.arcgis.com/en/arcmap/10.3/tools/spatial-statistics-toolbox/GUID-2C0DC6C8-B6AA-41C9-A8DC-277FE927AD40-web.png)
 
 GWR-output
 ![gwr_coef](https://github.com/lrayle/rental-listings-census/blob/master/figure/gwr_coef.jpg)
