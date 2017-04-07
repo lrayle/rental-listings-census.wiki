@@ -1,6 +1,7 @@
 
 ## Ways to improve the model
 1. Select features from great big dataset
+
 2. Add admin dummies(?)
 
 
@@ -13,3 +14,4 @@
 - GB - Lisa
 - GWR - Yang
 2. use to predict prices on website
+- Lisa
